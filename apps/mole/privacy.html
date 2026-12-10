@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#EDEDEA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121312" media="(prefers-color-scheme: dark)">
+<title>Mole Privacy Policy</title>
+<meta name="description" content="How the app handles your drink logs, notes, the optional AI reply, notifications, advertising, and Premium purchases.">
+<link rel="icon" href="/apps/mole/icon.png">
+<link rel="apple-touch-icon" href="/apps/mole/icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#EDEDEA;--surface:#ffffff;--ink:#121212;--muted:#5f5d58;--line:#DAD9D4;--accent:#0B7A53;--accent-ink:#ffffff;--soft:#e1efe8;--warn:#8a3b12;--warn-bg:#fdf0e6}
+@media(prefers-color-scheme:dark){:root{--bg:#121312;--surface:#1C1D1C;--ink:#F2F2EF;--muted:#b0aea8;--line:#2C2D2B;--accent:#2BC48A;--accent-ink:#0B1F17;--soft:#1f2a24;--warn:#ffc9a6;--warn-bg:#2b201a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent);font-weight:600}
+a:focus-visible,.button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px 14px;z-index:1}
+.wrap{width:min(880px,calc(100% - 32px));margin:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--ink);font-size:20px;font-weight:800;text-decoration:none;letter-spacing:-.01em}
+.brand img{width:32px;height:32px;border-radius:8px}
+.links{display:flex;flex-wrap:wrap;gap:4px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600}
+.links a:hover,.links a[aria-current=page]{background:var(--soft)}
+main{padding:40px 0 72px}
+.eyebrow{margin:0 0 8px;color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{margin:0 0 16px;font-size:clamp(34px,7vw,56px);line-height:1.08;letter-spacing:-.025em}
+h2{margin:0 0 12px;font-size:22px;line-height:1.3}
+h3{margin:22px 0 6px;font-size:17px}
+p,li{color:var(--muted)}ul,ol{padding-left:22px}
+.lede{max-width:660px;font-size:19px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 36px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700}
+.button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.card{margin:16px 0;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,5vw,32px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.grid .card{margin:0}
+.note{background:var(--warn-bg);border-color:transparent}.note p{color:var(--warn)}
+.meta{font-size:14px}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);font-size:14px}
+footer p{margin:4px 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="/apps/mole/"><img src="/apps/mole/icon.png" alt="" width="32" height="32">Mole</a><div class="links"><a href="/apps/mole/">Overview</a><a href="/apps/mole/support">Support</a><a href="/apps/mole/privacy" aria-current="page">Privacy</a><a href="/apps/mole/terms">Terms</a></div></nav></header>
+<main id="main" class="wrap">
+<p class="eyebrow">Mole · Legal</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective: December 10, 2026</p>
+<p>This policy applies to the Mole iPhone app (the “app”), published by THI TRUC QUYEN TRAN (“we”, “us”, or “our”). It explains what information the app handles and the choices you have.</p>
+<section class="card"><h2>1. On-device data</h2>
+<p>Your drink logs, notes, moods, goals and settings are stored on your device only. The app does not require an account. Nothing you write leaves your device unless you ask for an AI reply; then the app sends only what is listed under “AI reply” below.</p></section>
+<section class="card"><h2>2. AI reply (Premium, optional)</h2>
+<p>Only when you have Premium, tap to ask for a reply to a note, and agree on the screen that shows what is sent, the app sends to our server: the text of that note, up to 6 earlier messages in that conversation, your companion's name, that day's standard drinks, your weekly budget, the drinks you have had so far that week, and whether the day was dry. It also sends a random ID created for this install, used only to limit replies to 30 a day, and the app's access token.</p>
+<p>Our server forwards the note, the earlier messages, the companion's name and those day figures to Anthropic, which writes the reply with its Claude model. It does not forward the install ID or your IP address. Our server stores nothing on disk and does not log your notes, the replies, the install ID or your IP address; it keeps only a count of requests per install ID for the current day, in memory. Like any website, the web server in front of it may log IP addresses.</p>
+<p>The AI reply is not used for advertising. If you never use it, nothing you write leaves your device.</p></section>
+<section class="card"><h2>3. Notifications</h2>
+<p>If you allow notifications, the app schedules a daily reminder on your device. You can turn this off at any time in the app or in device Settings.</p></section>
+<section class="card"><h2>4. Advertising</h2>
+<p>The free version shows ads from Google AdMob. Google may process device identifiers, IP address, coarse location, ad interactions, and diagnostics to provide, secure, measure, or personalize ads where permitted. Where required, a consent message from Google is shown before ads load, and the app asks for tracking permission before personalized ads are used. Declining changes no feature. Your drink logs and notes are not shared with Google.</p></section>
+<section class="card"><h2>5. Purchases</h2>
+<p>Premium is an optional subscription or one-time purchase processed by Apple. Apple provides us with transaction status so the app can unlock Premium; we do not receive your payment-card details.</p></section>
+<section class="card"><h2>6. Your choices</h2>
+<p>You can deny or revoke notification and tracking permission in device Settings, update your ad consent choices from Settings in the app where offered, choose not to use the AI reply, buy Premium to remove ads, and uninstall the app to delete its local data, subject to device backups.</p></section>
+<section class="card"><h2>7. Changes to this policy</h2>
+<p>We may update this policy when the app, its providers, or legal requirements change. The effective date above shows the latest version.</p></section>
+<section class="card"><h2>8. Contact</h2>
+<p>Questions or privacy requests: <a href="mailto:trantrucquyen201@gmail.com">trantrucquyen201@gmail.com</a><br>THI TRUC QUYEN TRAN</p></section>
+</main>
+<footer class="wrap">
+<p><strong>THI TRUC QUYEN TRAN</strong></p>
+<p><a href="mailto:trantrucquyen201@gmail.com">trantrucquyen201@gmail.com</a></p>
+<p><a href="/apps/mole/">Overview</a> · <a href="/apps/mole/support">Support</a> · <a href="/apps/mole/privacy">Privacy</a> · <a href="/apps/mole/terms">Terms</a></p>
+</footer>
+</body>
+</html>
