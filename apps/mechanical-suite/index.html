@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#EDEDEA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121312" media="(prefers-color-scheme: dark)">
+<title>Mechanical Suite: STL Check, 3D Print Quotes</title>
+<meta name="description" content="Check STL files, estimate 3D print cost and work out bolt preload and torque, for small print shops and design engineers.">
+<link rel="icon" href="/apps/mechanical-suite/icon.png">
+<link rel="apple-touch-icon" href="/apps/mechanical-suite/icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#EDEDEA;--surface:#ffffff;--ink:#121212;--muted:#5f5d58;--line:#DAD9D4;--accent:#0B7A53;--accent-ink:#ffffff;--soft:#e1efe8;--warn:#8a3b12;--warn-bg:#fdf0e6}
+@media(prefers-color-scheme:dark){:root{--bg:#121312;--surface:#1C1D1C;--ink:#F2F2EF;--muted:#b0aea8;--line:#2C2D2B;--accent:#2BC48A;--accent-ink:#0B1F17;--soft:#1f2a24;--warn:#ffc9a6;--warn-bg:#2b201a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent);font-weight:600}
+a:focus-visible,.button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px 14px;z-index:1}
+.wrap{width:min(880px,calc(100% - 32px));margin:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--ink);font-size:20px;font-weight:800;text-decoration:none;letter-spacing:-.01em}
+.brand img{width:32px;height:32px;border-radius:8px}
+.links{display:flex;flex-wrap:wrap;gap:4px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600}
+.links a:hover,.links a[aria-current=page]{background:var(--soft)}
+main{padding:40px 0 72px}
+.eyebrow{margin:0 0 8px;color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{margin:0 0 16px;font-size:clamp(34px,7vw,56px);line-height:1.08;letter-spacing:-.025em}
+h2{margin:0 0 12px;font-size:22px;line-height:1.3}
+h3{margin:22px 0 6px;font-size:17px}
+p,li{color:var(--muted)}ul,ol{padding-left:22px}
+.lede{max-width:660px;font-size:19px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 36px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700}
+.button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.card{margin:16px 0;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,5vw,32px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.grid .card{margin:0}
+.note{background:var(--warn-bg);border-color:transparent}.note p{color:var(--warn)}
+.meta{font-size:14px}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);font-size:14px}
+footer p{margin:4px 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="/apps/mechanical-suite/"><img src="/apps/mechanical-suite/icon.png" alt="" width="32" height="32">Mechanical Suite</a><div class="links"><a href="/apps/mechanical-suite/" aria-current="page">Overview</a><a href="/apps/mechanical-suite/support">Support</a><a href="/apps/mechanical-suite/privacy">Privacy</a><a href="/apps/mechanical-suite/terms">Terms</a></div></nav></header>
+<main id="main" class="wrap">
+<p class="eyebrow">Productivity · iPad and iPhone</p>
+<h1>From STL file to a quote you can explain.</h1>
+<p class="lede">Confirm the units of an STL file, see where its mesh has problems, and turn your own machine and material numbers into a PDF quote. Work out bolt preload and tightening torque from the strength and torque coefficient you enter, and collect everything in one parts list.</p>
+<div class="actions"><a class="button" href="https://apps.apple.com/app/id6853043585">View on the App Store</a><a class="button secondary" href="/apps/mechanical-suite/support">Get support</a></div>
+<section class="grid" aria-label="Features">
+<div class="card"><h2>See mesh problems before you quote</h2><p>Finds open edges, flipped faces and other mesh problems, and shows where they are on the model.</p></div>
+<div class="card"><h2>Quote from your own numbers</h2><p>Estimates material, time and price from the machine and material profiles you enter, and labels every estimate as an estimate.</p></div>
+<div class="card"><h2>Check a bolt</h2><p>Relates preload and tightening torque using the values you enter, with the formula always shown.</p></div>
+</section>
+<section class="card">
+<h2>Ideal for</h2>
+<p>Small 3D print shops quoting customer files, and engineers checking a part or a bolted joint.</p>
+</section>
+</main>
+<footer class="wrap">
+<p><strong>THI TRUC QUYEN TRAN</strong></p>
+<p><a href="mailto:trantrucquyen201@gmail.com">trantrucquyen201@gmail.com</a></p>
+<p><a href="/apps/mechanical-suite/">Overview</a> · <a href="/apps/mechanical-suite/support">Support</a> · <a href="/apps/mechanical-suite/privacy">Privacy</a> · <a href="/apps/mechanical-suite/terms">Terms</a></p>
+</footer>
+</body>
+</html>
